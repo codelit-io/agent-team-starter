@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "workflow": "agent-workflow/workflow.json",
+  "template": "localbrief-private-workspace-review-team",
+  "openInCodelit": "https://codelit.io/agents/localbrief-private-workspace-review-team?sample=1&source=github&utm_source=github&utm_medium=repository&utm_campaign=github_open_source&utm_content=agent-team-starter"
+}
