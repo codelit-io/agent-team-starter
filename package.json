@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.115.0",
-    "openai": "^7.1.0",
+    "openai": "^7.3.0",
     "playwright-core": "^1.60.0"
   },
   "devDependencies": {
